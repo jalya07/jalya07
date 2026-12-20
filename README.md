@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=Jalya%20Hesenli&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Developer%20%C2%B7%20Baku%2C%20Azerbaijan&descSize=20&descAlignY=60&color=0:7C3AED,100:06B6D4" alt="Jalya Hesenli" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=Jalya%20Hesenli&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20and%20AI%20Developer%20-%20Baku%2C%20Azerbaijan&descSize=20&descAlignY=60&color=0:7C3AED,100:06B6D4" alt="Jalya Hesenli" width="100%"/>
 
 <a href="https://github.com/jalya07">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=I+build+AI+products+end+to+end;1st+place+%C2%B7+AI+and+the+Future+ideathon;2nd+place+%C2%B7+Agentic+AI+jury+contest;ASP.NET+Core+%2B+Python+%2B+AI+agents;Open+to+internships+and+junior+roles" alt="Typing animation" />
